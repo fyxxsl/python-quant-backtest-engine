@@ -1,0 +1,24 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local databases & artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.zip
+
+*.DAT
+state_weekly.json
+userdata_mini/
